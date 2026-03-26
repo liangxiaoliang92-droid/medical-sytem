@@ -1,0 +1,1 @@
+import{r as e}from"./request-D_YfTRBo.js";function n(t){return e.get("/department/page",{params:t})}function a(){return e.get("/department/list")}function p(t){return e.post("/department",t)}function u(t){return e.put("/department",t)}function m(t){return e.delete(`/department/${t}`)}export{n as a,p as c,m as d,a as g,u};

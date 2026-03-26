@@ -1,0 +1,1 @@
+import{r}from"./request-D_YfTRBo.js";function n(t){return r.get("/registration/page",{params:t})}function i(t){return r.post("/registration",t)}function s(t){return r.put(`/registration/cancel/${t}`)}function o(t,e){return r.put(`/registration/status/${t}?status=${e}`)}export{i as a,s as c,n as g,o as u};

@@ -1,0 +1,1 @@
+import{r as e}from"./request-D_YfTRBo.js";function a(t){return e.get("/patient/page",{params:t})}function i(){return e.get("/patient/list")}function r(t){return e.get(`/patient/user/${t}`)}function u(t){return e.post("/patient",t)}function s(t){return e.put("/patient",t)}export{a,i as b,u as c,r as g,s as u};

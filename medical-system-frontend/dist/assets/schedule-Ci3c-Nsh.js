@@ -1,0 +1,1 @@
+import{r as u}from"./request-D_YfTRBo.js";function c(e){return u.get("/schedule/page",{params:e})}function a(e){return u.get("/schedule/available",{params:e})}function l(e){return u.post("/schedule",e)}function r(e){return u.put("/schedule",e)}function n(e){return u.delete(`/schedule/${e}`)}export{a,l as c,n as d,c as g,r as u};
